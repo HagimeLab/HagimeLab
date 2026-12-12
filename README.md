@@ -29,36 +29,40 @@
 
 <table>
   <tr>
-    <td width="55%" valign="top">
-      <h3>🌸 关于我 / About Me</h3>
+    <td width="50%" valign="top">
+      <h3>关于我 / About Me</h3>
       <blockquote>
         “把复杂的推理与系统能力，做成轻量、离线、开箱即用的工具。”<br/>
         <sub><i>"Bringing inference and systems engineering down to local, lightweight, offline-first tools."</i></sub>
       </blockquote>
       <ul>
-        <li>🦀 专注 <b>端侧离线推理</b>：基于 Rust、ONNX Runtime 与 C++/NEON 探索端侧 ASR 与轻量大模型部署</li>
-        <li>📱 热衷 <b>Local-First 应用</b>：构建不依赖云端绑架的 Android 混合架构（Java + WebView + JNI + MCP）</li>
-        <li>🐹 折腾 <b>系统与网络工具</b>：使用 Go 与跨平台脚本打造轻量代理核心与桌面端工具链</li>
-        <li>🛠️ 工程信条：重基准测试、重实际落地，写能稳定跑在自己设备上的代码</li>
+        <li><b>端侧离线推理</b>：基于 Rust、ONNX Runtime 与 C++/NEON 探索端侧 ASR 与轻量模型部署</li>
+        <li><b>Local-First 应用</b>：构建不依赖云端绑架的 Android 混合架构（Java + WebView + JNI + MCP）</li>
+        <li><b>系统与网络工具</b>：使用 Go 与跨平台脚本打造轻量代理核心与桌面端工具链</li>
+        <li><b>工程信条</b>：重基准测试、重实际落地，写能稳定跑在自己设备上的代码</li>
       </ul>
     </td>
-    <td width="45%" valign="top">
-      <h3>⚡ 当前聚焦 / Current Focus</h3>
+    <td width="50%" valign="top">
+      <h3>当前聚焦 / Current Focus</h3>
+      <blockquote>
+        “保持轻量、保持离线、保持对底层性能与工程细节的掌控。”<br/>
+        <sub><i>"Stay lightweight, stay offline-capable, and keep full control over performance."</i></sub>
+      </blockquote>
       <table>
         <tr>
-          <td><b>🎙️ 端侧语音</b></td>
+          <td width="28%"><b>端侧语音</b></td>
           <td>Zipformer-Transducer 离线字幕推理与 Android JNI 封装</td>
         </tr>
         <tr>
-          <td><b>📚 本地学习</b></td>
+          <td><b>本地学习</b></td>
           <td>Android 本地题库、AI 答疑、离线 ASR 字幕与本地 MCP 服务</td>
         </tr>
         <tr>
-          <td><b>🌐 网络核心</b></td>
+          <td><b>网络核心</b></td>
           <td>Go 轻量代理核心与多端客户端适配</td>
         </tr>
         <tr>
-          <td><b>🤖 AI 工作流</b></td>
+          <td><b>AI 工作流</b></td>
           <td>Agent 协同开发、本地 CPU 大模型推理与自动化工具</td>
         </tr>
       </table>
@@ -115,6 +119,7 @@
 <details>
 <summary>✨ 其他折腾与关注方向 / Side Projects & Explorations</summary>
 
-### 📊 GitHub 数据 / GitHub Analysis
+- [`fuck-all-online-homeworks`](https://github.com/HagimeLab/fuck-all-online-homeworks) — 面向日常效率痛点的轻量网页小工具
+- 持续关注与跟进开源 AI Agent 与本地推理生态：如 `ARTEX`、`openset-llm`、`claude-code`、`crossdesk-server` 等
 
-<img src="https://streak-stats.demolab.com/?user=HagimeLab&amp;theme=tokyonight&amp;hide_border=true" alt="HagimeLab Streak Stats" height="175" />
+</details>
