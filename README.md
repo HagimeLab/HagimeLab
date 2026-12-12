@@ -1,7 +1,4 @@
 <!-- 顶部 Banner：可随时替换为你的自定义头图 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:282a36,100:44475a&height=180&section=header&text=HaGime&fontSize=56&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Systems%20%26%20Edge-AI%20Engineer%20%C2%B7%20Local-First%20Builder&descAlignY=62&descSize=16" alt="HaGime Banner" />
-</p>
 
 <table>
   <tr>
